@@ -2,6 +2,8 @@
 
 > **Claude Opus 5.5**（模型 ID：`claude-opus-5-5`）是 Anthropic 旗舰对话模型。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读官方价与分组倍率，到 `POST /v1/chat/completions`（以及 Anthropic Messages）的完整 **对话 API** 接入流程。价格与分组倍率**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：本文模型 `claude-opus-5-5` 的实时价格、分组倍率与模型广场实操截图核验见 [tryallapi-hub 专页](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-5.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** Claude Opus 5.5 · Claude API · TryAllAPI · OpenAI 兼容 · `claude-opus-5-5` · `/v1/chat/completions`
 
 ---
@@ -222,6 +224,7 @@ Anthropic Messages / Claude Code：Base URL `https://tryallapi.com`（以控制�
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 实测汇总（本文模型） | [tryallapi-hub · claude-opus-5-5](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-5.html) |
 | 文档站专页 | [claude-opus-5-5-api](https://docs.tryallapi.com/claude-opus-5-5-api/) |
 | 相关仓库 | [awesome-claude-opus-5.5](https://github.com/xianyu110/awesome-claude-opus-5.5) |
 
